@@ -1,0 +1,14 @@
+.env
+target/
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+.venv/
+# The ticket texts are not ours, only the trained numbers are here
+ml/*.csv

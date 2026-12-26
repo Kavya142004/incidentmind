@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:mysql://${DB_HOST:127.0.0.1}:${DB_PORT:3306}/incidentmind_test?createDatabaseIfNotExist=true&connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true
+app:
+  jwt-secret: only-for-tests-only-for-tests-only-for-tests
+  static-dir: ""
+  demo-password: demo-pass-12345
+  logins-per-minute: 1000

@@ -1,0 +1,14 @@
+{
+ "questions": 186,
+ "limit": 0.5,
+ "same_words": {
+  "first_is_right": 0.5914,
+  "average_precision": 0.5747
+ },
+ "same_meaning": {
+  "first_is_right": 0.6828,
+  "average_precision": 0.7103,
+  "found_above_limit": 0.8468,
+  "right_above_limit": 0.4356
+ }
+}
